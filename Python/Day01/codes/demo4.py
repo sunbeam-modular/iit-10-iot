@@ -7,4 +7,13 @@
 # it returns the value of string type. 
 
 
+Name = input("Enter your name :")
+print(f"Name = {Name}, type = {type(Name)}") # str
 
+
+Age = input("Enter your age :")
+print(f"Age = {Age}, type = {type(Age)}") # str
+
+
+Age = int(input("Enter your age :"))
+print(f"Age = {Age}, type = {type(Age)}") # int
