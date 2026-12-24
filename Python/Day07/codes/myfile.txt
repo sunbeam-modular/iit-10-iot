@@ -1,0 +1,5 @@
+Common Pivot Selection Strategies
+• First or last element. Pick arr[low] or arr[high]. This is the easiest approach to code, but it degrades to slow O(n²) time if the array is already sorted or reverse-sorted.
+• Middle element. Pick arr[(low + high) // 2]. This avoids the worst-case slowdown on already-sorted inputs, though specific array patterns can still trigger O(n²) behavior.
+• Random element. Pick a random index between low and high and swap it with the first or last element before partitioning. Commenters on Stack Overflow and algorithm guides note this prevents consistently bad splits on patterned inputs, making O(n²) runtime virtually impossible in practice.
+• Median-of-three. Look at the first, middle, and last elements, sort those three, and pick the middle value as the pivot. Multiple commenters on Stack Overflow note that this reliably avoids extreme values on sorted or nearly sorted data, though it performs slightly more comparisons than a single random pivot.
