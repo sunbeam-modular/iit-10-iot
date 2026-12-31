@@ -1,0 +1,13 @@
+<html>
+    <h1>Add new device : </h1>
+    <form action="{{ url_for("add_device")}}" method="post">
+        <label>Id : </label>
+        <input type="text" id="d_id" name="id">
+        <label>Name : </label>
+        <input type="text" id="d_name" name="name">
+        <label>Type : </label>
+        <input type="text" id="d_type" name="type">
+        <label>Location : </label>
+        <input type="text" id="d_loc" name="loc">
+        <button>Submit</button>
+</html>
